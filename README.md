@@ -14,11 +14,11 @@ poveznica za stranicu PozdravPage.vue: http://localhost:9000/#/pozdrav
 
 zadatak 7.
 instalirani paketi za pokretanje index.js:
-npm init
-npm install express
-npm install -g nodemon
-npm install mysql
-npm install cors
+npm init,
+npm install express,
+npm install -g nodemon,
+npm install mysql,
+npm install cors,
 npm install body-parser
 
 pokretanje: nodemon index.js
